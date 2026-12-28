@@ -1,3 +1,5 @@
+#include <cstdint>
+#include <initializer_list>
 #include <atomic>
 #include <dlfcn.h>
 #include <fstream>
